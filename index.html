@@ -761,6 +761,24 @@
       .cta-banner{padding:24px;text-align:center;justify-content:center}
       footer{padding-bottom:150px}
     }
+  
+    .chips{position:sticky;top:76px;z-index:40;display:flex;justify-content:center;gap:8px;overflow-x:auto;padding:12px 16px;background:#f7f2ea}
+    .chips button{flex:none;font:600 .95rem Cairo,sans-serif;padding:7px 24px;border-radius:30px;border:1px solid #d9c39a;background:#fff;cursor:pointer}
+    .chips .on{background:#d9a441;border-color:#d9a441}
+    .wrap2{width:min(1000px,100%);margin:auto;padding:0 16px 60px}
+    .wrap2 section{padding:36px 0 0;scroll-margin-top:140px}
+    .wrap2 h2{font-size:1.4rem;border-inline-start:4px solid #d9a441;padding-inline-start:10px;margin-bottom:14px}
+    #packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+    #packages h2{grid-column:1/-1;margin:0}
+    .card{display:flex;gap:12px;padding:10px;background:#fff;border:1px solid #e9dfce;border-radius:16px}
+    .card img{width:96px;height:120px;flex:none;border-radius:12px}
+    .card p,.txt{color:#776b60;font-size:.9rem}
+    .book{margin-top:8px;font:700 .9rem Cairo,sans-serif;background:#d9a441;border:0;border-radius:10px;padding:7px 18px;cursor:pointer}
+    .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+    .gal img{aspect-ratio:4/5}
+    .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+    .links a{background:#fff;border:1px solid #e9dfce;border-radius:12px;padding:12px;text-align:center;font-weight:600}
+    @media(max-width:760px){.chips{top:64px;justify-content:flex-start}.wrap2{padding-bottom:150px}}
   </style>
 </head>
 <body class="photos-animated">
@@ -817,220 +835,30 @@
         <div class="hero-photo"><img src="الهوا.jpeg" alt="من تصوير الهوا"></div>
       </div>
     </section>
-
-    <div class="peach-band">
-      <div class="marquee-track">
-        <span>✦ الهوا للتصوير الفوتوغرافي</span>
-        <span>✦ إضاءة سينمائية تبرز حضورك</span>
-        <span>✦ راحة تامة أمام الكاميرا</span>
-        <span>✦ تحرير لوني راقٍ يدوم</span>
-        <span>✦ الهوا للتصوير الفوتوغرافي</span>
-        <span>✦ إضاءة سينمائية تبرز حضورك</span>
-        <span>✦ راحة تامة أمام الكاميرا</span>
-        <span>✦ تحرير لوني راقٍ يدوم</span>
-      </div>
-    </div>
-
-    <section id="works">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>أحدث أعمالي</h2>
-            <p>مختارات حديثة من جلسات البورتريه، الزفاف، والهويات البصرية.</p>
-          </div>
-        </div>
-        <div class="works-grid" id="worksGrid"></div>
-      </div>
-    </section>
-
-    <section id="about" style="background: var(--bg-soft);">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-photo motion-photo" data-parallax>
-            <img
-              src="./WhatsApp Image 2026-12-22 at 10.03.45 PM.jpeg"
-              alt="عن الهوا"
-              style="object-position: center 20%;"
-              onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80';"
-            />
-          </div>
-          <div>
-            <h2 style="font-family:'Amiri',serif; font-size:clamp(2rem,3.6vw,3rem); margin-bottom:14px;">من أنا</h2>
-            <p style="color:var(--muted); margin-bottom:14px;">
-              أؤمن أن أفضل صورة هي تلك التي تشبهك في لحظة صفاء حقيقية. في <strong>الهوا</strong> نرافقك بخطوات واضحة، من اختيار الموقع والإضاءة وحتى تسليم ملفات عالية الدقة جاهزة للمشاركة والطباعة.
-            </p>
-            <p style="color:var(--muted); margin-bottom:22px;">
-              سواء كانت جلسة شخصية، مناسبة عائلية، أو إطلاق علامة تجارية، نضمن لك تجربة سلسة ونتيجة ترفع قيمة حضورك.
-            </p>
-            <div class="social-row">
-              <a class="social-btn" href="https://wa.me/201024158130" target="_blank" rel="noopener" aria-label="واتساب">
-                <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 0 0 3.2 16.8L2 22l5.4-1.4A11 11 0 1 0 20.5 3.5zm-8.5 18a9 9 0 0 1-4.6-1.3l-.3-.2-3.2.8.9-3.1-.2-.3A9 9 0 1 1 12 21.5zm5-6.8c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.5l.4-.5.2-.4c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg>
-              </a>
-              <a class="social-btn" href="https://www.facebook.com/share/1FLZLEjiDS/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="فيسبوك">
-                <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H8.3v3.2h2.8V22h2.4z"/></svg>
-              </a>
-              <a class="social-btn" href="https://instagram.com/mohamed_said_ph1" target="_blank" rel="noopener" aria-label="إنستغرام">
-                <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm9.6 1.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="horizontal-strip" id="stripGrid"></div>
-      </div>
-    </section>
-
-    <section id="moments">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>توثيق أجمل لحظاتك</h2>
-            <p>تفاصيل صغيرة تتحول إلى أرشيف بصري يليق بذكرياتك.</p>
-          </div>
-        </div>
-        <div class="moments-grid" id="momentsGrid"></div>
-      </div>
-    </section>
-
-    <section id="expertise" style="background: var(--bg-soft);">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>الخبرات</h2>
-            <p>مسارات تصوير مصممة لتمنحك نتيجة احترافية دون تعقيد.</p>
-          </div>
-        </div>
-        <div class="expertise-grid">
-          <article class="tilt-card">
-            <span>01</span>
-            <h3>حفلات الزفاف والمناسبات</h3>
-            <p>تغطية متكاملة توازن بين اللحظات العفوية والبورتريه الكلاسيكي مع إضاءة ناعمة تدوم.</p>
-          </article>
-          <article class="tilt-card">
-            <span>02</span>
-            <h3>بورتريه وتحرير فني</h3>
-            <p>جلسات فردية وعائلية بإرشاد مريح وتصحيح لوني يحافظ على ملامحك الطبيعية بدقة.</p>
-          </article>
-          <article class="tilt-card">
-            <span>03</span>
-            <h3>حملات العلامات التجارية</h3>
-            <p>صور منتجات وحملات إعلانية متناسقة الهوية ترفع معدلات الثقة والمبيعات.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="packages">
-      <div class="container">
-        <div class="section-head"><div><h2>الباكدجات</h2><p>اختار اللي يناسب مناسبتك.</p></div></div>
-        <div class="expertise-grid">
-          <article class="tilt-card">
-            <span>800 جنيه</span>
-            <h3>سيشن</h3>
-            <p>ساعة تصوير<br>20 صورة معدلة<br>مكان واحد<br>التسليم خلال 5 أيام</p><br>
-            <button class="cta-pill" type="button" data-open-booking>احجز</button>
-          </article>
-          <article class="tilt-card">
-            <span>2000 جنيه</span>
-            <h3>خطوبة</h3>
-            <p>3 ساعات تصوير<br>60 صورة معدلة<br>ألبوم صغير<br>التسليم خلال 10 أيام</p><br>
-            <button class="cta-pill" type="button" data-open-booking>احجز</button>
-          </article>
-          <article class="tilt-card">
-            <span>5000 جنيه</span>
-            <h3>فرح كامل</h3>
-            <p>يوم كامل<br>200 صورة معدلة<br>ألبوم وفيديو قصير<br>التسليم خلال 3 أسابيع</p><br>
-            <button class="cta-pill" type="button" data-open-booking>احجز</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="cta-banner">
-          <div>
-            <h2>جاهز تبدأ جلستك مع الهوا؟</h2>
-            <p>احجز موعدك الآن أو تواصل معنا مباشرة لاختيار الباقة الأنسب لمناسبتك أو علامتك.</p>
-          </div>
-          <div class="hero-actions">
-            <button class="cta-pill" type="button" data-open-booking>تأكيد الحجز</button>
-            <a class="ghost-btn" href="https://wa.me/201024158130" target="_blank" rel="noopener">واتساب مباشر</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>تابعنا على إنستغرام</h2>
-            <p>لقطات يومية وكواليس من استوديو الهوا.</p>
-          </div>
-        </div>
-        <div class="ig-grid" id="igGrid"></div>
-      </div>
-    </section>
+<nav class="chips" id="chips">
+  <button class="on" data-f="all">الكل</button>
+  <button data-f="s">سيشن</button>
+  <button data-f="e">خطوبة</button>
+  <button data-f="w">فرح</button>
+</nav>
+<div class="wrap2">
+<section id="packages">
+  <h2>الباكدجات</h2>
+  <!-- غيري الأسعار والمميزات والصور هنا -->
+  <div class="card" data-c="s"><img src="s1.jpg" alt=""><div><h3>سيشن</h3><p>ساعة تصوير · 20 صورة معدلة · مكان واحد</p><button class="book" data-p="سيشن">800 ج · احجز</button></div></div>
+  <div class="card" data-c="e"><img src="s2.jpg" alt=""><div><h3>خطوبة</h3><p>3 ساعات · 60 صورة معدلة · ألبوم صغير</p><button class="book" data-p="خطوبة">2000 ج · احجز</button></div></div>
+  <div class="card" data-c="w"><img src="s3.jpg" alt=""><div><h3>فرح كامل</h3><p>يوم كامل · 200 صورة · ألبوم وفيديو قصير</p><button class="book" data-p="فرح كامل">5000 ج · احجز</button></div></div>
+</section>
+<section id="works">
+  <h2>أعمالي</h2>
+  <div class="gal">
+    <img src="1.jpg" alt=""><img src="2.jpg" alt=""><img src="3.jpg" alt=""><img src="4.jpg" alt="">
+  </div>
+</section>
+<section id="about"><h2>من أنا</h2><p class="txt">أؤمن إن أحلى صورة هي اللي تشبهك. بنرافقك من اختيار المكان لحد تسليم الصور.</p></section>
+<section id="contact"><h2>تواصل</h2><div class="links"><a href="https://wa.me/201024158130">واتساب</a><a href="tel:+201024158130">اتصال</a><a href="https://instagram.com/mohamed_said_ph1">إنستجرام</a><a href="https://www.facebook.com/share/1FLZLEjiDS/">فيسبوك</a></div></section>
+</div>
   </main>
-
-  <footer id="contact">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a class="brand-link" href="#top" style="margin-bottom:12px;">
-            <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
-              <path d="M8 22V12h10M56 22V12H46M8 42v10h10M56 42v10H46" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
-              <g class="aperture-ring">
-                <circle cx="32" cy="32" r="16" fill="none" stroke="#111111" stroke-width="2.2"/>
-                <path d="M32 16l10 12M46 24l-2 16M42 46l-16-2M18 40l2-16M22 18l16 2" stroke="#111111" stroke-width="1.8"/>
-              </g>
-              <circle cx="32" cy="32" r="6" fill="#d98b73"/>
-              <circle cx="49" cy="15" r="2.6" fill="#d98b73"/>
-            </svg>
-            <span class="brand-wordmark">الهوا</span>
-          </a>
-          <p style="color:var(--muted); font-size:0.92rem; max-width:34ch;">
-            تصوير فوتوغرافي يجمع بين الحس التحريري والانضباط في المواعيد والجودة.
-          </p>
-        </div>
-        <div class="footer-col">
-          <h4>روابط سريعة</h4>
-          <ul>
-            <li><a href="#works">أحدث أعمالي</a></li>
-            <li><a href="#about">من أنا</a></li>
-            <li><a href="#expertise">الخبرات</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>التواصل</h4>
-          <ul>
-            <li>Mohamedmazzika1998@gmail.com</li>
-            <li>+20 10 2415 8130</li>
-            <li><a href="https://www.facebook.com/share/1FLZLEjiDS/?mibextid=wwXIfr" target="_blank" rel="noopener">صفحة الهوا على فيسبوك</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>منصاتنا</h4>
-          <div class="social-row">
-            <a class="social-btn" href="https://wa.me/201024158130" target="_blank" rel="noopener" aria-label="واتساب">
-              <svg viewBox="0 0 24 24"><path d="M20.5 3.5A11 11 0 0 0 3.2 16.8L2 22l5.4-1.4A11 11 0 1 0 20.5 3.5zm-8.5 18a9 9 0 0 1-4.6-1.3l-.3-.2-3.2.8.9-3.1-.2-.3A9 9 0 1 1 12 21.5zm5-6.8c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.1.2-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.5l.4-.5.2-.4c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg>
-            </a>
-            <a class="social-btn" href="https://www.facebook.com/share/1FLZLEjiDS/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="فيسبوك">
-              <svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H8.3v3.2h2.8V22h2.4z"/></svg>
-            </a>
-            <a class="social-btn" href="https://instagram.com/mohamed_said_ph1" target="_blank" rel="noopener" aria-label="إنستغرام">
-              <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm9.6 1.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© 2026 الهوا — جميع الحقوق محفوظة</span>
-        <span>تصميم وتنفيذ تحريري</span>
-      </div>
-    </div>
-  </footer>
 
   <!-- Lightbox Modal -->
   <div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
@@ -1052,9 +880,7 @@
         <input type="tel" placeholder="رقم الهاتف / واتساب" required />
         <select required>
           <option value="">اختر نوع الجلسة</option>
-          <option>حفل زفاف / مناسبة</option>
-          <option>بورتريه شخصي</option>
-          <option>حملة علامة تجارية</option>
+          <option>سيشن</option><option>خطوبة</option><option>فرح كامل</option>
         </select>
         <textarea rows="3" placeholder="تفاصيل الموعد أو المكان"></textarea>
         <button class="cta-pill" type="submit" style="justify-content:center;">إرسال الطلب</button>
@@ -1064,145 +890,35 @@
   </div>
 
   <script>
-    const works = [
-      { title: 'همس الضوء', cat: 'بورتريه تحريري', img: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80' },
-      { title: 'عقد قران دافئ', cat: 'حفلات الزفاف', img: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80' },
-      { title: 'هوية عطرية', cat: 'علامات تجارية', img: 'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80' }
-    ];
-
-    const stripPhotos = [
-      'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80',
-      'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80',
-      'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80',
-      'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80'
-    ];
-
-    const moments = [
-      { title: 'تفاصيل الفستان', cat: 'زفاف', img: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80' },
-      { title: 'إطلالة صباحية', cat: 'بورتريه', img: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=80' },
-      { title: 'ظلال الاستوديو', cat: 'تحرير فني', img: 'https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=700&q=80' },
-      { title: 'مجموعة خريفية', cat: 'تجاري', img: 'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80' }
-    ];
-
-    const igPhotos = [
-      ...works.map(w => w.img),
-      ...stripPhotos.slice(0, 3)
-    ];
-
-    const lightbox = document.getElementById('lightboxModal');
-    const lightboxImg = document.getElementById('lightboxImg');
-    const lightboxTitle = document.getElementById('lightboxTitle');
-    const lightboxCat = document.getElementById('lightboxCategory');
-
-    function openLightbox(title, cat, img) {
-      lightboxImg.src = img;
-      lightboxTitle.textContent = title;
-      lightboxCat.textContent = cat;
-      lightbox.classList.add('open');
-    }
-
-    const worksGrid = document.getElementById('worksGrid');
-    works.forEach((w, i) => {
-      const card = document.createElement('article');
-      card.className = 'work-card motion-photo';
-      card.dataset.parallax = '';
-      card.style.setProperty('--kb-dur', `${15 + i * 2}s`);
-      card.style.setProperty('--kb-delay', `${i * -2}s`);
-      card.innerHTML = `
-        <img src="${w.img}" alt="${w.title}" />
-        <div class="work-overlay">
-          <div class="plus-badge">+</div>
-          <strong>${w.title}</strong>
-          <span style="font-size:0.88rem;">${w.cat}</span>
-        </div>
-      `;
-      card.addEventListener('click', () => openLightbox(w.title, w.cat, w.img));
-      worksGrid.appendChild(card);
+    document.querySelectorAll('img').forEach(i => {
+      const fix = () => { i.onerror = null; i.src = 'الهوا.jpeg'; };
+      i.onerror = fix;
+      if (i.getAttribute('src') && i.complete && !i.naturalWidth) fix();
     });
-
-    const stripGrid = document.getElementById('stripGrid');
-    stripPhotos.forEach((src, i) => {
-      const el = document.createElement('div');
-      el.className = 'strip-item motion-photo';
-      el.dataset.parallax = '';
-      el.style.setProperty('--kb-dur', `${14 + i * 2}s`);
-      el.innerHTML = `<img src="${src}" alt="لقطة من الهوا" />`;
-      stripGrid.appendChild(el);
+    const modal = document.getElementById('bookingModal');
+    const form = document.getElementById('bookingForm');
+    document.querySelectorAll('[data-open-booking],[data-p]').forEach(b => b.onclick = () => {
+      if (b.dataset.p) form.querySelector('select').value = b.dataset.p;
+      modal.classList.add('open');
     });
-
-    const momentsGrid = document.getElementById('momentsGrid');
-    moments.forEach((m, i) => {
-      const el = document.createElement('div');
-      el.className = 'moment-card motion-photo';
-      el.dataset.parallax = '';
-      el.style.setProperty('--kb-dur', `${16 + i}s`);
-      el.innerHTML = `<img src="${m.img}" alt="${m.title}" />`;
-      el.addEventListener('click', () => openLightbox(m.title, m.cat, m.img));
-      momentsGrid.appendChild(el);
-    });
-
-    const igGrid = document.getElementById('igGrid');
-    igPhotos.forEach((src, i) => {
-      const el = document.createElement('div');
-      el.className = 'ig-item motion-photo';
-      el.style.setProperty('--kb-dur', `${13 + i}s`);
-      el.innerHTML = `<img src="${src}" alt="إنستغرام الهوا" />`;
-      el.addEventListener('click', () => openLightbox('إنستغرام الهوا', 'كواليس التصوير', src));
-      igGrid.appendChild(el);
-    });
-
-    // Motion toggle
-    const motionToggle = document.getElementById('motionToggle');
-    motionToggle.addEventListener('click', () => {
-      const active = document.body.classList.toggle('photos-animated');
-      motionToggle.classList.toggle('active', active);
-      motionToggle.textContent = active ? 'حركة الصور: تشغيل' : 'حركة الصور: إيقاف';
-    });
-
-    // Scroll Parallax
-    const parallaxEls = [...document.querySelectorAll('[data-parallax]')];
-    function updateParallax() {
-      const vh = window.innerHeight || 1;
-      parallaxEls.forEach(el => {
-        const r = el.getBoundingClientRect();
-        const progress = Math.max(-1, Math.min(1, (vh * 0.5 - (r.top + r.height * 0.5)) / vh));
-        el.style.setProperty('--parallax', progress.toFixed(3));
-      });
-    }
-    window.addEventListener('scroll', updateParallax, { passive: true });
-    updateParallax();
-
-    // Modals
-    document.getElementById('closeLightbox').addEventListener('click', () => lightbox.classList.remove('open'));
-    lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.classList.remove('open'); });
-
-    const bookingModal = document.getElementById('bookingModal');
-    document.querySelectorAll('[data-open-booking]').forEach(btn => {
-      btn.addEventListener('click', () => bookingModal.classList.add('open'));
-    });
-    document.getElementById('closeBooking').addEventListener('click', () => bookingModal.classList.remove('open'));
-    bookingModal.addEventListener('click', e => { if (e.target === bookingModal) bookingModal.classList.remove('open'); });
-
-    document.getElementById('bookingForm').addEventListener('submit', e => {
+    document.getElementById('closeBooking').onclick = () => modal.classList.remove('open');
+    form.onsubmit = e => {
       e.preventDefault();
-      const text = [...e.target.querySelectorAll('input,select,textarea')].map(f => f.value).join('\n');
+      const text = [...form.querySelectorAll('input,select,textarea')].map(f => f.value).join('\n');
       location.href = 'https://wa.me/201024158130?text=' + encodeURIComponent(text);
-    });
-
-    // Mobile menu
-    const navList = document.querySelector('.nav-list');
-    document.getElementById('burgerBtn').addEventListener('click', () => {
-      navList.style.cssText = navList.style.display === 'flex' ? '' :
+    };
+    document.getElementById('chips').onclick = e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      document.querySelectorAll('.chips button').forEach(x => x.classList.toggle('on', x === b));
+      document.querySelectorAll('.card').forEach(c => c.style.display = b.dataset.f === 'all' || c.dataset.c === b.dataset.f ? '' : 'none');
+      document.getElementById('packages').scrollIntoView({behavior:'smooth'});
+    };
+    const nav = document.querySelector('.nav-list');
+    document.getElementById('burgerBtn').onclick = () => {
+      nav.style.cssText = nav.style.display === 'flex' ? '' :
         'display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:#14100e;padding:16px';
-    });
-
-    // Mobile dropdowns
-    document.querySelectorAll('.nav-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const item = btn.closest('.nav-item');
-        item.classList.toggle('open');
-      });
-    });
+    };
   </script>
 </body>
 </html>
