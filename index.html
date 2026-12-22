@@ -742,6 +742,25 @@
     .hero-photo{min-height:0;overflow:hidden}
     .hero-photo img{object-position:center 20%}
     @media(max-width:760px){.hero-split{grid-template-columns:1fr;height:auto}.hero-photo{order:-1;height:65vh}}
+  
+    /* Mobile polish */
+    @media(max-width:760px){
+      .nav-wrap{height:64px}
+      .burger{margin-inline-start:auto}
+      .hero-split{display:flex;flex-direction:column;min-height:0}
+      .hero-photo{height:56vh;height:56svh;flex:none}
+      .hero-text{align-items:center;text-align:center;padding:24px 20px 40px}
+      .hero-text h1{font-size:2.6rem;line-height:1.4}
+      .hero-text h1 br{display:none}
+      .hero-text p{font-size:1rem;margin:6px 0 20px}
+      .hero-text .cta-pill{width:100%;max-width:320px;justify-content:center}
+      section:not(.hero){padding:52px 0}
+      .section-head{margin-bottom:22px}
+      .floating-socials{left:8px;bottom:10px;gap:6px}
+      .floating-socials .social-btn{width:36px;height:36px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+      .cta-banner{padding:24px;text-align:center;justify-content:center}
+      footer{padding-bottom:150px}
+    }
   </style>
 </head>
 <body class="photos-animated">
@@ -1174,7 +1193,7 @@
     const navList = document.querySelector('.nav-list');
     document.getElementById('burgerBtn').addEventListener('click', () => {
       navList.style.cssText = navList.style.display === 'flex' ? '' :
-        'display:flex;position:absolute;top:76px;right:0;left:0;flex-direction:column;background:#14100e;padding:16px';
+        'display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:#14100e;padding:16px';
     });
 
     // Mobile dropdowns
